@@ -1,0 +1,6 @@
+:root { --ink: #111; --muted: #555; --accent: #219e4a; --bg: #fff; }
+@media (prefers-color-scheme: dark) { :root { --ink: #eee; --muted: #aaa; --bg: #111; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 16px 80px; }
+h1 { font-size: 32px; margin: 0 0 4px; } h2 { font-size: 21px; margin-top: 32px; }
+.muted { color: var(--muted); } a { color: var(--accent); }
